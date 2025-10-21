@@ -1,0 +1,17 @@
+# Python and venv
+.venv/
+__pycache__/
+*.pyc
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Generated artifacts
+*.png
+*.pcap
+*.csv
+security_report_*.txt
+packet_capture_*.txt
+sniffer_*_log.txt

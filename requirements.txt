@@ -1,0 +1,6 @@
+scapy
+dearpygui
+matplotlib
+# Optional for ML classification (provide model at models/sentinel_model.joblib)
+# scikit-learn
+# joblib
